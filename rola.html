@@ -9,7 +9,6 @@ main{max-width:420px;margin:auto;padding-block:48px;padding-inline:20px}
 h1{font-family:'Dancing Script',serif;font-size:42px;margin:4px 0 6px}
 .sub{color:var(--gold);margin:0 0 28px}
 .btn{display:block;width:100%;box-sizing:border-box;margin:14px 0;padding:18px;border:2px solid var(--gold);border-radius:40px;font:700 20px Tajawal,Tahoma,sans-serif;text-decoration:none;cursor:pointer;background:var(--red);color:var(--on)}
-.song{background:transparent}
 #msg{background:var(--card);color:var(--ink);border-radius:16px;padding:24px;font-size:19px;line-height:2;margin-top:8px}
 #scene{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
 main{position:relative;z-index:1;text-shadow:0 1px 5px #000c}
@@ -29,7 +28,8 @@ body{background:linear-gradient(#071a1c,#0f3328 60%,#1b4033) fixed}
 <p>شكرًا على كل مرة وقفتي فيها جنبي، وعلى كل سر حفظتيه.</p>
 <p>ميلاد مجيد وكل سنة وإنتي طيبة. بحبك ❤️</p>
 </div>
-<a class="btn song" href="https://www.youtube.com/watch?v=HTxKfWwEVKM" target="_blank" rel="noopener">🎵 The song</a>
+<audio id="au" src="rola-song.mp3" preload="auto" autoplay></audio>
+<script>(()=>{const a=document.getElementById("au"),ev=["click","touchend","keydown"];const stop=()=>ev.forEach(e=>removeEventListener(e,go,true));function go(){a.play().then(stop).catch(()=>{})}ev.forEach(e=>addEventListener(e,go,true));go()})()</script>
 </main>
 <script>b.onclick=()=>{msg.hidden=!msg.hidden;b.setAttribute('aria-expanded',!msg.hidden)}</script>
 <script>
