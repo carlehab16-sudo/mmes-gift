@@ -1,0 +1,29 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A gift for Brabeero</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Tajawal:wght@400;700&display=swap">
+<style>
+:root{--bg:#123b2c;--card:#fbf4e6;--ink:#2a1c16;--red:#a8202a;--gold:#e0b354;--on:#fbf4e6}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--on);font-family:Tajawal,Tahoma,sans-serif;text-align:center}
+main{max-width:420px;margin:auto;padding-block:48px;padding-inline:20px}
+.star{font-size:44px;color:var(--gold)}
+h1{font-family:'Dancing Script',serif;font-size:42px;margin:4px 0 6px}
+.sub{color:var(--gold);margin:0 0 28px}
+.btn{display:block;width:100%;box-sizing:border-box;margin:14px 0;padding:18px;border:2px solid var(--gold);border-radius:40px;font:700 20px Tajawal,Tahoma,sans-serif;text-decoration:none;cursor:pointer;background:var(--red);color:var(--on)}
+.song{background:transparent}
+#msg{background:var(--card);color:var(--ink);border-radius:16px;padding:24px;font-size:19px;line-height:2;margin-top:8px}
+</style>
+<main lang="en">
+<div class="star" aria-hidden="true">★</div>
+<h1>For Brabeero</h1>
+<p class="sub">Merry Christmas</p>
+<button class="btn" id="b" aria-expanded="false" aria-controls="msg">💌 The message</button>
+<div id="msg" dir="rtl" lang="ar" hidden>
+<p><bdi>Brabeero</bdi>،</p>
+<p>كل عيد وإنت ضهرنا وسندنا. وجودك لوحده بيطمنا إن كل حاجة هتبقى تمام.</p>
+<p>يمكن مش بنقولها كتير، بس إحنا واخدين بالنا من تعبك ومن كل حاجة بتعملها عشانا من غير ما تستنى كلمة شكر.</p>
+<p>السنة دي حبيت أقولك شكرًا، وإني فخور بيك.</p>
+<p>ميلاد مجيد وكل سنة وإنت طيب. بحبك ❤️</p>
+</div>
+<a class="btn song" href="https://www.youtube.com/watch?v=-tDh_vuuNv0" target="_blank" rel="noopener">🎵 The song</a>
+</main>
+<script>b.onclick=()=>{msg.hidden=!msg.hidden;b.setAttribute('aria-expanded',!msg.hidden)}</script>
